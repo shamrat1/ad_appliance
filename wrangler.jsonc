@@ -1,0 +1,8 @@
+{
+  "name": "ad-appliance",
+  "compatibility_date": "2026-12-26",
+  // The site is plain files in this folder, so there is no build step.
+  "assets": {
+    "directory": "."
+  }
+}
